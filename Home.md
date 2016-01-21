@@ -1,0 +1,8 @@
+Welcome to the spring2016_recursivereality wiki!
+
+JOIN THE CLASS SLACK: https://spring2016-recursive.slack.com
+- use your first name as your username
+- sign-up with your newschool.edu e-mail address
+- use the class Slack for all communication from now on
+
+DOWNLOAD UNITY, FREE VERSION IS OK, DO NOT PIRATE UNITY: http://unity3d.com/get-unity
