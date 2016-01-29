@@ -12,6 +12,11 @@ DOWNLOAD UNITY, FREE PERSONAL VERSION IS OK, DO NOT PIRATE UNITY
 
 ***
 
+# WEEK 1 homework:
+- try to get the Demo Scene running on Oculus DK2 with your laptop
+- install, download, and activate Unity v5.3.1p4 http://unity3d.com/unity/qa/patch-releases
+- watch Star Trek The Next Generation episode 1x15 “11001001” (free on Hulu: http://www.hulu.com/watch/441981)
+
 ***
 
 # VR INSTALLATION FOR WINDOWS
