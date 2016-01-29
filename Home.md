@@ -17,12 +17,12 @@ DOWNLOAD UNITY, FREE PERSONAL VERSION IS OK, DO NOT PIRATE UNITY
 # VR INSTALLATION FOR WINDOWS
 - if you have a Geforce GPU, install latest nvidia GPU drivers https://developer.nvidia.com/gameworks-vr-driver-support
 - restart computer
-- install Oculus Runtime 0.8 (uninstall and reinstall if you already installed it before)
+- install Oculus Runtime 0.8 (uninstall and reinstall if you already installed it before) https://developer.oculus.com/downloads/
 - restart computer
 - proceed to "VR TEST PROCESS" section below to make sure it's working
 
 # VR INSTALLATION FOR MAC OSX
-- download and install Oculus Runtime 0.5 for Mac
+- download and install Oculus Runtime 0.5 for Mac https://developer.oculus.com/downloads/
 - proceed to "VR TEST PROCESS" section below to make sure it's working at all (it will probably be half broken)
 - go to OSX System Preferences > Display, check "Mirror Display", click "Gather Windows"
 - in the "Rift DK2" window, set it to rotate 90 degrees
