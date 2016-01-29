@@ -1,4 +1,4 @@
-Welcome to the spring2016_recursivereality wiki!
+### This is a course repository for the Parsons School for Design MFADT class "Recursive Reality", Spring 2016
 
 JOIN THE CLASS SLACK: https://spring2016-recursive.slack.com
 - use your first name as your username
