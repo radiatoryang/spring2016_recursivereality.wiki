@@ -10,6 +10,9 @@ DOWNLOAD UNITY, FREE PERSONAL VERSION IS OK, DO NOT PIRATE UNITY
 - http://unity3d.com/get-unity
 - we will be using MonoDevelop in class; if you have never coded before, please use MonoDevelop so you can follow along
 
+### VR INSTALLATION PROCESS / TROUBLESHOOTING
+https://github.com/radiatoryang/spring2016_recursivereality/wiki/VR-installation-process-and-troubleshooting
+
 ***
 
 # WEEK 1 homework:
