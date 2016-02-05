@@ -41,3 +41,5 @@ launchctl setenv Oculus_LibOVR_HSWToggleEnabled 1
 
 2) then in Oculus Config Util, click "Advanced" button
 and disable the Health Safety Warning checkbox
+
+3) DO NOT "CLOSE" the Oculus Config Util, or else it will reset the Health Safety Warning -- instead, MINIMIZE the Oculus COnfig Util
