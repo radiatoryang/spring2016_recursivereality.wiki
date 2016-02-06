@@ -15,6 +15,19 @@ https://github.com/radiatoryang/spring2016_recursivereality/wiki/VR-installation
 
 ***
 
+# WEEK 2 HOMEWORK:
+### build a large landscape to explore in VR
+- use the Terrain tool, have some trees and grass... try to fill the entire Terrain http://docs.unity3d.com/Manual/script-Terrain.html
+- have fog, have custom skybox
+- import some background sound (birds chirping, wind, or it can be music) (1. put the file in the Assets folder, 2. drag it from Project tab into your Scene tab)
+- use the First Person Controller, let us walk around and explore your world
+### read a short story called "The Veldt" by Ray Bradbury
+### Bryan's office hours: Wednesdays 1:30-4, Fridays before class
+
+***
+
+***
+
 # WEEK 1 homework:
 - try to get the Demo Scene running on Oculus DK2 with your laptop
 - install, download, and activate Unity v5.3.1p4 http://unity3d.com/unity/qa/patch-releases
