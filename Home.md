@@ -21,8 +21,10 @@ https://github.com/radiatoryang/spring2016_recursivereality/wiki/VR-installation
 - have fog, have custom skybox
 - import some background sound (birds chirping, wind, or it can be music) (1. put the file in the Assets folder, 2. drag it from Project tab into your Scene tab)
 - use the First Person Controller, let us walk around and explore your world
-### read a short story called "The Veldt" by Ray Bradbury
-### Bryan's office hours: Wednesdays 1:30-4, Fridays before class
+
+### read a short story "The Veldt" by Ray Bradbury http://www.veddma.com/veddma/Veldt.htm
+
+### Bryan's office hours: Wednesdays 1:30-4 and/or Fridays before class
 
 ***
 
