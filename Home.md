@@ -13,6 +13,9 @@ DOWNLOAD UNITY, FREE PERSONAL VERSION IS OK, DO NOT PIRATE UNITY
 ### VR INSTALLATION PROCESS / TROUBLESHOOTING
 https://github.com/radiatoryang/spring2016_recursivereality/wiki/VR-installation-process-and-troubleshooting
 
+# NEW TO UNITY? DO THE ROLL-A-BALL TUTORIAL
+Do this tutorial; it'll take maybe an hour or two, but it will give you a good basis in Unity http://unity3d.com/learn/tutorials/projects/roll-ball-tutorial
+
 ***
 
 # WEEK 2 HOMEWORK:
