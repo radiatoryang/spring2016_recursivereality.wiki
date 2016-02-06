@@ -20,7 +20,7 @@ https://github.com/radiatoryang/spring2016_recursivereality/wiki/VR-installation
 - use the Terrain tool, have some trees and grass... try to fill the entire Terrain http://docs.unity3d.com/Manual/script-Terrain.html
 - have fog, have custom skybox
 - import some background sound (birds chirping, wind, or it can be music) (1. put the file in the Assets folder, 2. drag it from Project tab into your Scene tab)
-- use the First Person Controller, let us walk around and explore your world
+- use the First Person Controller, let us walk around and explore your world; don't forget to modify line 100 to use the Main Camera forward instead of the body's forward (https://github.com/radiatoryang/spring2016_recursivereality/commit/80a54eb01f5b1e163afe150183e62933487d555a)
 
 ### read a short story "The Veldt" by Ray Bradbury http://www.veddma.com/veddma/Veldt.htm
 
