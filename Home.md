@@ -18,6 +18,17 @@ Do this tutorial; it'll take maybe an hour or two, but it will give you a good b
 
 ***
 
+# WEEK 3 HOMEWORK, due Feb 19:
+### build a small space in Unity with thing(s) that do stuff when we look at them
+- when we look at a dinosaur, does it roar? when we look at a tree, does it grow? keep it simple, but still be interesting
+- code from class: [VRUtility.cs](https://github.com/radiatoryang/spring2016_recursivereality/blob/master/week03/Assets/scripts/VRUtility.cs) and [RaycastGaze.cs](https://github.com/radiatoryang/spring2016_recursivereality/blob/master/week03/Assets/scripts/RaycastGaze.cs) -- *PUT THE RAYCASTGAZE.CS SCRIPT ON AN OBJECT WITH A COLLIDER (THE THING YOU WANT TO LOOK AT)*
+- to learn more about raycasting: https://unity3d.com/learn/tutorials/modules/beginner/physics/raycasting
+
+### read ch. 1 of "Hamlet on the Holodeck" by Janet Murray (check Slack for PDF excerpt), be ready to discuss in class next week
+
+***
+***
+
 # WEEK 2 HOMEWORK:
 ### build a large landscape to explore in VR
 - use the Terrain tool, have some trees and grass... try to fill the entire Terrain http://docs.unity3d.com/Manual/script-Terrain.html
