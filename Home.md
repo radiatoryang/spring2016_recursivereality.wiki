@@ -18,6 +18,19 @@ Do this tutorial; it'll take maybe an hour or two, but it will give you a good b
 
 ***
 
+# WEEK 4 HOMEWORK, due Feb 26:
+
+### make a first prototype for your midterm
+
+### MIDTERM: make a *physically-comfortable* stationary VR experience
+- input methods are up to you (gaze-trigger, keyboard input, mouse input)
+- must be interactive in some form
+- 2-5 minutes, ideally just in 1 room
+
+
+***
+***
+
 # WEEK 3 HOMEWORK, due Feb 19:
 ### build a small space in Unity with thing(s) that do stuff when we look at them
 - when we look at a dinosaur, does it roar? when we look at a tree, does it grow? keep it simple, but still be interesting
