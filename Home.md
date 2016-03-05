@@ -10,6 +10,25 @@ Do this tutorial; it'll take maybe an hour or two, but it will give you a good b
 
 ***
 
+# week 6, march 4
+- ok new raycast code that will hopefully work on Windows and OSX: https://gist.github.com/radiatoryang/6a838424b3dbfaacd22f (replace your "Ray ray" line with lines 38-52)
+- how's your midterm project going? let's test!
+- animation in Unity, animation logic ("Mecanim")
+
+### homework: have your prototype mostly working! be ready to discuss and demo your project!
+
+### next week:
+- last class before spring break (I'm away in SF for GDC Mar16-18)
+- short demo / presentations about our projects
+- how to record video documentation of your VR project
+	(requirement for your deliverable)
+- let's talk about lighting
+- midterm project deliverable is due the Monday of spring break
+
+***
+
+***
+
 # WEEK 4 HOMEWORK, due Feb 26:
 
 ### make a first prototype for your midterm
