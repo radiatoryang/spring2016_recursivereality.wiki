@@ -1,5 +1,5 @@
 # VR INSTALLATION FOR WINDOWS
-- if you have a Geforce GPU, install latest nvidia GPU drivers https://developer.nvidia.com/gameworks-vr-driver-support
+- if you have a Geforce GPU, install latest nvidia GPU drivers https://developer.nvidia.com/gameworks-vr-driver-support ... if you have an AMD or Radeon GPU, install latest AMD GPU drivers http://support.amd.com/en-us/kb-articles/Pages/latest-catalyst-windows-beta.aspx
 - restart computer
 - install Oculus Runtime 0.8 (uninstall and reinstall if you already installed it before) https://developer.oculus.com/downloads/
 - restart computer
