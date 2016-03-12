@@ -9,6 +9,28 @@ https://github.com/radiatoryang/spring2016_recursivereality/wiki/VR-installation
 Do this tutorial; it'll take maybe an hour or two, but it will give you a good basis in Unity http://unity3d.com/learn/tutorials/projects/roll-ball-tutorial
 
 ***
+# week 7, march 11
+### MIDTERM DELIVERABLE DUE ON MARCH 21 (Monday) (to turn it in: message it to me in the Slack! turning it in early is OK)
+- 1 screenshot or image, from inside VR
+- a video of your project (put on YouTube or Vimeo etc)
+- 1 paragraph description (what is it? what do we do in it?)
+
+### how to record and document your VR project
+
+1) Get OBS Studio, download and install it
+2) Configuring OBS Studio to output to file
+3) Created a new "scene", added video sources for that scene
+4) add a "Video Capture Device" source = webcam
+5) add a "Window" source = VR thing in Unity, or standalone build
+6) press "Start Recording"
+
+additional notes for MAC OSX: 
+- you might have to click the "inject" button to record your screen
+- you will need "Soundflower" https://github.com/mattingalls/Soundflower to pipe your desktop audio through OBS
+
+***
+
+***
 
 # week 6, march 4
 - ok new raycast code that will hopefully work on Windows and OSX: https://gist.github.com/radiatoryang/6a838424b3dbfaacd22f (replace your "Ray ray" line with lines 38-52)
