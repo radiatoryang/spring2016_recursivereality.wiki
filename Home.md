@@ -18,11 +18,16 @@ Do this tutorial; it'll take maybe an hour or two, but it will give you a good b
 ### how to record and document your VR project
 
 1) Get OBS Studio, download and install it
-2) Configuring OBS Studio to output to file
+
+2) Configuring OBS Studio to output to file -- click "Settings" button > click "Video" sidebar > switch top center dropdown to "Advanced" > change mode to "FFMpeg file output" and select where on your computer the video files will go
+
 3) Created a new "scene", added video sources for that scene
+
 4) add a "Video Capture Device" source = webcam
-5) add a "Window" source = VR thing in Unity, or standalone build
-6) press "Start Recording"
+
+5) add a "Window" source = VR thing in Unity, or ideally a standalone build
+
+6) press "Start Recording"... when you're done, click "Stop Recording"
 
 additional notes for MAC OSX: 
 - you might have to click the "inject" button to record your screen
