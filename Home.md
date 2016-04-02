@@ -9,6 +9,19 @@ https://github.com/radiatoryang/spring2016_recursivereality/wiki/VR-installation
 Do this tutorial; it'll take maybe an hour or two, but it will give you a good basis in Unity http://unity3d.com/learn/tutorials/projects/roll-ball-tutorial
 
 ***
+
+# week 10, april 1
+
+### make a small short narrative experience using photospheres
+- have at least 3+ rooms / ohotospheres
+- include audio for at least one room (you can record your own, use music, or go to freesound.org )
+- let it be interactive somehow (click on invisible buttons? raycast?)
+- you can use other peoples' photospheres (e.g. SphereShare.net, HDR Labs)... to download photosphere textures at SphereShare.net, just use a URL like http://sphereshare.net/SphereShareServer/www/spheres/[IMAGE_ID].jpg -- where [IMAGE_ID] is the hexadecimal hash at the end of a sphere's URL, like "ba9687a32a980c104c6a32266ee48fb8"
+
+***
+
+***
+
 # week 7, march 11
 ### MIDTERM DELIVERABLE DUE ON MARCH 21 (Monday) (to turn it in: message it to me in the Slack! turning it in early is OK)
 - 1 screenshot or image, from inside VR
