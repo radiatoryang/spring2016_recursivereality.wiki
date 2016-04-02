@@ -37,7 +37,6 @@ https://support.google.com/maps/answer/6273385?hl=en
 #### step 6: drag and drop it onto a 3D Sphere
 
 #### step 7: configure Sphere material: set material shader to "Unlit/Photosphere" 
-
 <code><pre>
 // Unlit shader. Simplest possible textured shader.
 // - no lighting
