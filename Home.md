@@ -18,6 +18,93 @@ Do this tutorial; it'll take maybe an hour or two, but it will give you a good b
 - let it be interactive somehow (click on invisible buttons? raycast?)
 - you can use other peoples' photospheres (e.g. SphereShare.net, HDR Labs)... to download photosphere textures at SphereShare.net, just use a URL like http://sphereshare.net/SphereShareServer/www/spheres/[IMAGE_ID].jpg -- where [IMAGE_ID] is the hexadecimal hash at the end of a sphere's URL, like "ba9687a32a980c104c6a32266ee48fb8"
 
+#### step 1: get "Goggle Street View" photosphere app for your phone
+
+IOS: https://itunes.apple.com/us/app/photo-sphere-camera/id904418768
+ANDROID: https://play.google.com/store/apps/details?id=com.google.android.street&hl=en
+
+#### step 2: configure Street View's app settings 
+enable "Save To Album" (or "Save to Camera Roll")
+
+#### step 3: make photospheres
+http://geojournalism.org/2015/02/create-immersive-photo-experiences-with-google-photo-sphere/
+https://support.google.com/maps/answer/6273385?hl=en
+
+#### step 4: e-mail yourself the JPG, or save it Dropbox or Google Photo or whatever
+
+#### step 5: bring the JPG into Unity
+
+#### step 6: drag and drop it onto a 3D Sphere
+
+#### step 7: configure Sphere material: set material shader to "Unlit/Photosphere" 
+
+<code><pre>
+// Unlit shader. Simplest possible textured shader.
+// - no lighting
+// - no lightmap support
+// - no per-material color
+
+Shader "Unlit/Photosphere" {
+Properties {
+    _MainTex ("Base (RGB)", 2D) = "white" {}
+}
+
+SubShader {
+    Tags { "RenderType"="Opaque" }
+    LOD 100
+
+    // hide the front of a polygon, only show the back of a polygon
+    Cull Front
+    
+    Pass {  
+        CGPROGRAM
+            #pragma vertex vert
+            #pragma fragment frag
+            #pragma multi_compile_fog
+            
+            #include "UnityCG.cginc"
+
+            struct appdata_t {
+                float4 vertex : POSITION;
+                float2 texcoord : TEXCOORD0;
+            };
+
+            struct v2f {
+                float4 vertex : SV_POSITION;
+                half2 texcoord : TEXCOORD0;
+                UNITY_FOG_COORDS(1)
+            };
+
+            sampler2D _MainTex;
+            float4 _MainTex_ST;
+            
+            v2f vert (appdata_t v)
+            {
+                v2f o;
+                o.vertex = mul(UNITY_MATRIX_MVP, v.vertex);
+                o.texcoord = TRANSFORM_TEX(v.texcoord, _MainTex);
+                UNITY_TRANSFER_FOG(o,o.vertex);
+                return o;
+            }
+            
+            fixed4 frag (v2f i) : SV_Target
+            {
+                fixed4 col = tex2D(_MainTex, i.texcoord);
+                UNITY_APPLY_FOG(i.fogCoord, col);
+                UNITY_OPAQUE_ALPHA(col.a);
+                return col;
+            }
+        ENDCG
+    }
+}
+
+}</pre></code>
+
+#### step 8: put a camera inside the sphere, test in VR, make sure it works
+
+#### step 9: setup Button UIs, add interactivity 
+* for more info: https://unity3d.com/learn/tutorials/modules/beginner/ui/ui-button
+
 ***
 
 ***
