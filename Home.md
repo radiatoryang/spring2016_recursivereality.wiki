@@ -12,7 +12,7 @@ Do this tutorial; it'll take maybe an hour or two, but it will give you a good b
 
 # week 10, april 1
 
-### make a small short narrative experience using photospheres
+## make a small short narrative experience using photospheres
 - have at least 3+ rooms / ohotospheres
 - include audio for at least one room (you can record your own, use music, or go to freesound.org )
 - let it be interactive somehow (click on invisible buttons? raycast?)
