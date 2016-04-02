@@ -37,7 +37,7 @@ https://support.google.com/maps/answer/6273385?hl=en
 #### step 6: drag and drop it onto a 3D Sphere
 
 #### step 7: configure Sphere material: set material shader to "Unlit/Photosphere" 
-<code><pre>
+<pre>
 // Unlit shader. Simplest possible textured shader.
 // - no lighting
 // - no lightmap support
@@ -97,7 +97,8 @@ SubShader {
     }
 }
 
-}</pre></code>
+}
+</pre>
 
 #### step 8: put a camera inside the sphere, test in VR, make sure it works
 
