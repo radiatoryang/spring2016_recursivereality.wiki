@@ -10,6 +10,19 @@ Do this tutorial; it'll take maybe an hour or two, but it will give you a good b
 
 ***
 
+# WEEK 11, april 8
+
+- read ch. 4A (first half of chapter 4) of Hamlet on the Holodeck (check Slack for PDF)
+- bring a plan for your final project
+
+### WHAT IS YOUR FINAL PROJECT?
+- you can do a group project
+- OK to share this project with another class, just tell the other teacher too
+- you can continue off your midterm (but if you do, expand the concept)
+- you also don't have to make anything (you can also perform or write something)
+
+***
+
 # week 10, april 1
 
 ## make a small short narrative experience using photospheres
