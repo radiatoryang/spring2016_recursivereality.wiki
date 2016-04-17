@@ -10,6 +10,12 @@ Do this tutorial; it'll take maybe an hour or two, but it will give you a good b
 
 ***
 
+# WEEK 12, april 15
+
+- NO CLASS NEXT FRIDAY (APRIL 22) -- Robert has to give a talk in Berlin! -- please ask Bryan (or trusted classmates) if you need any help with anything
+- read ch. 4B (second half of chapter 4) of Hamlet on the Holodeck, pg 110-125 (check Slack for PDF)
+- **SHOW FINAL PROJECT PROGRESS!!!**
+
 # WEEK 11, april 8
 
 - read ch. 4A (first half of chapter 4) of Hamlet on the Holodeck (check Slack for PDF)
