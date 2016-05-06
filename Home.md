@@ -10,8 +10,8 @@ Do this tutorial; it'll take maybe an hour or two, but it will give you a good b
 
 ***
 
-# FINAL HOMEWORK FOR MAY 13
-- prepare for one last demo / presentation
+# FINAL HOMEWORK, DUE MAY 13
+- prepare for last demo / presentation
 - you will be asked to talk briefly about your project: the initial concept, how it changed, what gave you trouble, what was fun to do
 - work on your final project deliverable
 - (optional) bring a food / school-appropriate beverage / treat to share with the class
