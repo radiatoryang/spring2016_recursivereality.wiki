@@ -22,6 +22,8 @@ Do this tutorial; it'll take maybe an hour or two, but it will give you a good b
 - 1 paragraph description (what is it? what do we do in it?)
 
 ***
+***
+***
 
 # WEEK 12, april 15
 
