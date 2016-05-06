@@ -10,6 +10,18 @@ Do this tutorial; it'll take maybe an hour or two, but it will give you a good b
 
 ***
 
+# HOMEWORK FOR MAY 13
+- prepare for one last demo / presentation
+- you will be asked to talk briefly about your project: the initial concept, how it changed, what gave you trouble, what was fun to do
+- work on your final project deliverable
+
+## FINAL PROJECT DELIVERABLE DUE ON MAY 20 (one week after last class; submit via Slack message)
+- 1 screenshot or image, from inside VR
+- a video of your project (put on YouTube or Vimeo etc)
+- 1 paragraph description (what is it? what do we do in it?)
+
+***
+
 # WEEK 12, april 15
 
 - NO CLASS NEXT FRIDAY (APRIL 22) -- Robert has to give a talk in Berlin! -- please ask Bryan (or trusted classmates) if you need any help with anything
